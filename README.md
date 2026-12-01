@@ -1,11 +1,11 @@
-# Hi, I'm Krishnam Garg 👋
+# Hi, I'm Krishnam Garg 
 
 ---
 ## 🛠️ Tech Stack
 
 **Languages**
 
-`Python` `Java` `JavaScript` `HTML` `CSS` `SQL`
+`Python` `Java` `JavaScript` `SQL`
 
 **Libraries & Tools**
 
@@ -17,7 +17,7 @@
 
 **Currently Learning**
 
-`Data Structures & Algorithms` `Machine Learning` `OOP` `Web Development`
+`Data Structures & Algorithms` `Machine Learning` `OOP` `Full Stack Development`
 
 ---
 
@@ -34,13 +34,13 @@ A Python-based desktop assistant combining multiple technologies into a single i
 * Integrated utilities such as weather, time, date and web-based functionality
 * Designed as a modular desktop interface for interacting with different services
 
-### BU Soundscape (Currently Working On)
+### BU Soundscape
 
 **Campus Noise Mapping & Visualization**
 
 A campus-level environmental data visualization project focused on mapping noise pollution.
 
-* Uses **geospatial data and GeoJSON** to represent campus zones
+* Uses **geospatial data** to represent campus zones
 * Visualizes measured sound levels using **latitude/longitude coordinates**
 * Implements dB-based normalization and heatmap visualization
 * Designed to make spatial noise patterns easier to understand
@@ -52,24 +52,8 @@ A campus-level environmental data visualization project focused on mapping noise
 * **IPSC IT Fest 2025 — Programming: 2nd Place**
 * **Inter BET IT Fest 2025–26 — Python Coding: 1st Place**
 * **Inter BET IT Fest 2024–25 — Coding: 2nd Place**
-* Participated many in school-level **web development, coding, and technology competitions**
+* Participated in multiple **web development, coding, and technology competitions**
 
-
----
-
-## 📚 Current Focus
-
-```text
-DSA & Problem Solving
-        ↓
-Machine Learning
-        ↓
-Web Development
-        ↓
-Building Practical Projects
-```
-
-The current focus is on moving from individual projects toward writing **cleaner, more maintainable and scalable software**, while developing stronger fundamentals in computer science.
 
 ---
 
