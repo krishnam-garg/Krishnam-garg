@@ -57,9 +57,7 @@ I enjoy exploring how things work, turning ideas into projects, exploring new fi
 ### Frameworks & Libraries
 
 <p align="left">
-  <a href="https://react.dev">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" width="42" height="42" alt="React"/>
-  </a>
+  <a href="https://react.dev"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" width="42" height="42" alt="React"/></a>
   <a href="https://nodejs.org">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" width="42" height="42" alt="Node.js"/>
   </a>
