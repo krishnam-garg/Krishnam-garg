@@ -1,70 +1,66 @@
-# Hi, I'm Krishnam Garg 
+<div align="center">
+
+# Hi, I'm Krishnam
+
+**Computer Science Student · Software Development**
+
+I enjoy exploring how software works, turning ideas into practical projects, exploring new fields, breaking things and the fixing them.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/krishnamgarg)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:krishnamgarg01@gmail.com)
+
+</div>
 
 ---
-## 🛠️ Tech Stack
+
+## About
+
+- Interested in building software across web and Python-based applications.
+- Exploring DSA, Frontend Development, and data-driven problem-solving.
+- Enjoy working across both the technical and visual sides of a project.
+- Always learning, experimenting, and refining my approach through hands-on work.
+
+## Technical Skills
 
 **Languages**
 
-`Python` `Java` `JavaScript` `SQL`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-**Libraries & Tools**
+**Frameworks & Libraries**
 
-`NumPy` `Pandas` `Matplotlib` `OpenCV` `MediaPipe` `Tkinter` `Folium`
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 
-**Databases**
+**Data Science & Machine Learning**
 
-`MySQL` `PostgreSQL` `SupaBase`
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 
-**Currently Learning**
+**Databases & Tools**
 
-`Data Structures & Algorithms` `Machine Learning` `OOP` `Full Stack Development`
-
----
-
-## 🚀 Projects
-
-### K.R.I.S.H.
-
-**Keenly Responsive Interactive System Hub**
-
-A Python-based desktop assistant combining multiple technologies into a single interactive system.
-
-* Built with **Python, Tkinter, OpenCV, MediaPipe and Gemini API**
-* Implemented **voice commands and hand-tracking interactions**
-* Integrated utilities such as weather, time, date and web-based functionality
-* Designed as a modular desktop interface for interacting with different services
-
-### BU Soundscape
-
-**Campus Noise Mapping & Visualization**
-
-A campus-level environmental data visualization project focused on mapping noise pollution.
-
-* Uses **geospatial data** to represent campus zones
-* Visualizes measured sound levels using **latitude/longitude coordinates**
-* Implements dB-based normalization and heatmap visualization
-* Designed to make spatial noise patterns easier to understand
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![GIMP](https://img.shields.io/badge/GIMP-657D8B?style=flat&logo=gimp&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white)
 
 ---
 
-## 🏆 Experience & Achievements
+## GitHub Overview
 
-* **IPSC IT Fest 2025 — Programming: 2nd Place**
-* **Inter BET IT Fest 2025–26 — Python Coding: 1st Place**
-* **Inter BET IT Fest 2024–25 — Coding: 2nd Place**
-* Participated in multiple **web development, coding, and technology competitions**
+<div align="center">
 
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=krishnam-garg&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
 
----
-
-## 🤝 Let's Connect
-
-I'm interested in collaborating on **software projects, hackathons, developer communities and technology-focused initiatives**.
-
-[LinkedIn](linkedin.com/in/krishnam-garg) • [Email](mailto:krishnamgarg75@gmail.com)
+</div>
 
 ---
 
-<p align="center">
-  <i>Building, learning, and improving — one project at a time.</i>
-</p>
+## What I'm Interested In
+
+- **Software Development** — designing and building useful applications.
+- **Web Technologies** — creating responsive interfaces and full-stack experiences.
+- **Machine Learning** — experimenting with data, models, and intelligent systems.
+- **Computer Vision** — exploring image processing and vision-based applications.
+
+---
+
+<div align="center">
+
+*Building things, learning continuously, and getting better with every iteration.*
+
+</div>
