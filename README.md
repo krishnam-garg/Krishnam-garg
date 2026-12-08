@@ -7,18 +7,21 @@
 I enjoy exploring how things work, turning ideas into projects, exploring new fields, breaking things and then fixing them.
 
 <div align="center">
-
-<a href="https://linkedin.com/in/krishnamgarg" target="_blank">
-  <img src="https://commons.wikimedia.org/wiki/File:LinkedIn_icon.svg" alt="LinkedIn" width="32" height="32"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:krishnamgarg01@gmail.com">
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" width="32" height="32"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://instagram.com/krishnamgarg_" target="_blank">
-  <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="32" height="32"/>
-</a>
+  <a href="https://linkedin.com/in/krishnamgarg">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
+         width="32" height="32" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:krishnamgarg01@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335"
+         width="32" height="32" alt="Email" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/krishnamgarg_">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F"
+         width="32" height="32" alt="Instagram" />
+  </a>
+</div>
 
 </div>
 
