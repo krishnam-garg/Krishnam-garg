@@ -7,20 +7,11 @@
 I enjoy exploring how things work, turning ideas into projects, exploring new fields, breaking things and then fixing them.
 
 <div align="center">
-  <a href="https://linkedin.com/in/krishnamgarg">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
-         width="32" height="32" alt="LinkedIn" />
-  </a>
+  <a href="https://linkedin.com/in/krishnamgarg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="32" height="32" alt="LinkedIn" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:krishnamgarg01@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335"
-         width="32" height="32" alt="Email" />
-  </a>
+  <a href="mailto:krishnamgarg01@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/krishnamgarg_">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F"
-         width="32" height="32" alt="Instagram" />
-  </a>
+  <a href="https://instagram.com/krishnamgarg_"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram" /></a>
 </div>
 
 
@@ -58,21 +49,11 @@ I enjoy exploring how things work, turning ideas into projects, exploring new fi
 
 <p align="left">
   <a href="https://react.dev"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" width="42" height="42" alt="React"/></a>
-  <a href="https://nodejs.org">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" width="42" height="42" alt="Node.js"/>
-  </a>
-  <a href="https://expressjs.com">
-    <img src="https://skillicons.dev/icons?i=express&theme=light" width="42" height="42" alt="Express"/>
-  </a>
-  <a href="https://fastapi.tiangolo.com">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="42" height="42" alt="FastAPI"/>
-  </a>
-  <a href="https://tailwindcss.com">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS"/>
-  </a>
-  <a href="https://vite.dev">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="42" height="42" alt="Vite"/>
-  </a>
+  <a href="https://nodejs.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" width="42" height="42" alt="Node.js"/></a>
+  <a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express&theme=light" width="42" height="42" alt="Express"/></a>
+  <a href="https://fastapi.tiangolo.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="42" height="42" alt="FastAPI"/></a>
+  <a href="https://tailwindcss.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS"/></a>
+  <a href="https://vite.dev"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="42" height="42" alt="Vite"/></a>
 </p>
 
 ### Data Science & Machine Learning
@@ -93,9 +74,8 @@ I enjoy exploring how things work, turning ideas into projects, exploring new fi
   <a href="https://www.mysql.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="42" height="42" alt="MySQL"/></a>
   <a href="https://supabase.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="42" height="42" alt="Supabase"/></a>
   <a href="https://git-scm.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git"/></a>
-<a href="https://github.com">
-  <img src="https://skillicons.dev/icons?i=github&theme=light" width="42" height="42" alt="GitHub"/>
-</a>  <a href="https://www.gimp.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-original.svg" width="42" height="42" alt="GIMP"/></a>
+  <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github&theme=light" width="42" height="42" alt="GitHub"/></a>
+  <a href="https://www.gimp.org"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-original.svg" width="42" height="42" alt="GIMP"/></a>
   <a href="https://www.canva.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" width="42" height="42" alt="Canva"/></a>
 </p>
 
