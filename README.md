@@ -23,7 +23,7 @@ I enjoy exploring how things work, turning ideas into projects, exploring new fi
   </a>
 </div>
 
-</div>
+
 
 <br/>
 
