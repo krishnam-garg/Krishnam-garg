@@ -2,9 +2,9 @@
 
 # Hi, I'm Krishnam
 
-**Computer Science Student · Software Development · Machine Learning**
+**Computer Science Student · Software Development**
 
-I enjoy exploring how software works, turning ideas into practical projects, and learning new technologies along the way.
+I enjoy exploring how things work, turning ideas into projects, exploring new fields, breaking things and then fixing them.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/krishnamgarg)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:krishnamgarg01@gmail.com)
