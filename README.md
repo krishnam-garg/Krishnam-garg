@@ -2,12 +2,15 @@
 
 # Hi, I'm Krishnam
 
-**Computer Science Student · Software Development**
+**Computer Science Student · Software Development · Machine Learning**
 
-I enjoy exploring how software works, turning ideas into practical projects, exploring new fields, breaking things and the fixing them.
+I enjoy exploring how software works, turning ideas into practical projects, and learning new technologies along the way.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/krishnamgarg)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:krishnamgarg01@gmail.com)
+
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=krishnam-garg&theme=dark&hide_border=true)
 
 </div>
 
@@ -19,7 +22,6 @@ I enjoy exploring how software works, turning ideas into practical projects, exp
 - Exploring DSA, Frontend Development, and data-driven problem-solving.
 - Enjoy working across both the technical and visual sides of a project.
 - Always learning, experimenting, and refining my approach through hands-on work.
-
 ## Technical Skills
 
 **Languages**
@@ -40,11 +42,13 @@ I enjoy exploring how software works, turning ideas into practical projects, exp
 
 ---
 
-## GitHub Overview
+
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.shion.dev/api?username=krishnam-garg&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=krishnam-garg&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+
+![Top Contributed Repositories](https://github-contributor-stats.vercel.app/api?username=krishnam-garg&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 </div>
 
@@ -55,7 +59,7 @@ I enjoy exploring how software works, turning ideas into practical projects, exp
 - **Software Development** — designing and building useful applications.
 - **Web Technologies** — creating responsive interfaces and full-stack experiences.
 - **Machine Learning** — experimenting with data, models, and intelligent systems.
-- **Computer Vision** — exploring image processing and vision-based applications.
+
 
 ---
 
