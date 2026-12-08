@@ -9,7 +9,7 @@ I enjoy exploring how things work, turning ideas into projects, exploring new fi
 <div align="center">
 
 <a href="https://linkedin.com/in/krishnamgarg" target="_blank">
-  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" width="32" height="32"/>
+  <img src="https://commons.wikimedia.org/wiki/File:LinkedIn_icon.svg" alt="LinkedIn" width="32" height="32"/>
 </a>
 &nbsp;&nbsp;
 <a href="mailto:krishnamgarg01@gmail.com">
