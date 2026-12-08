@@ -10,7 +10,7 @@ I enjoy exploring how software works, turning ideas into practical projects, and
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:krishnamgarg01@gmail.com)
 
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=krishnam-garg&theme=dark&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=krishnam-garg&theme=midnight-purple&hide_border=true)
 
 </div>
 
@@ -46,9 +46,9 @@ I enjoy exploring how software works, turning ideas into practical projects, and
 
 <div align="center">
 
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=krishnam-garg&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=krishnam-garg&theme=midnight-purple&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-![Top Contributed Repositories](https://github-contributor-stats.vercel.app/api?username=krishnam-garg&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![Top Contributed Repositories](https://github-contributor-stats.vercel.app/api?username=krishnam-garg&limit=5&theme=midnight-purple&hide_border=true&combine_all_yearly_contributions=true)
 
 </div>
 
