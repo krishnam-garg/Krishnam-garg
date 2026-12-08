@@ -6,20 +6,21 @@
 
 I enjoy exploring how things work, turning ideas into projects, exploring new fields, breaking things and then fixing them.
 
+
+<br/>
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=krishnam-garg&theme=midnight-purple&hide_border=true)
+
+</div>
+
+<br/>
+
 <div align="center">
   <a href="https://linkedin.com/in/krishnamgarg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="32" height="32" alt="LinkedIn" /></a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:krishnamgarg01@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email" /></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://instagram.com/krishnamgarg_"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram" /></a>
-</div>
-
-
-
-<br/>
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=krishnam-garg&theme=midnight-purple&hide_border=true)
-
 </div>
 
 ---
